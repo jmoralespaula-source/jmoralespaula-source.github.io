@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Tech University | Innovación</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <i class="fas fa-atom"></i> Centro Universitario<span class="highlight"> Los Ángeles</span>
+    </div>
+    <nav class="nav">
+        <button id="menuToggle" class="menu-btn" aria-label="Abrir menú">
+            <i class="fas fa-bars"></i>
+        </button>
+        <ul id="main-menu">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#carreras">Programas</a></li>
+            <li><a href="#galeria">Campus</a></li>
+            <li><a href="#info">Conocenos</a></li>
+            <li><a href="#contacto" class="nav-cta">Aplicar</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="inicio" class="slider-container">
+        <div class="slider" id="slider">
+            <div class="slide active" style="background-image: url('sl1.png');">
+                <div class="overlay"></div>
+                <div class="slide-content">
+                    <h1>Diseña el <span class="gradient-text">Futuro</span></h1>
+                    <p>Tecnología, Arte y Ciencia en un solo lugar.</p>
+                    <a href="#carreras" class="cta-btn">Explorar Futuro <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('sl2.png');">
+                <div class="overlay"></div>
+                <div class="slide-content">
+                    <h1>Código & <span class="gradient-text">Creatividad</span></h1>
+                    <p>Donde las ideas se convierten en software.</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('sl3.png');">
+                <div class="overlay"></div>
+                <div class="slide-content">
+                    <h1>Espacios <span class="gradient-text">Inteligentes</span></h1>
+                    <p>Laboratorios de última generación.</p>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slide-btn" id="prev"><i class="fas fa-arrow-left"></i></button>
+            <button class="slide-btn" id="next"><i class="fas fa-arrow-right"></i></button>
+        </div>
+    </section>
+
+    <section id="nosotros" class="section container">
+        <div class="content-wrapper">
+            <div class="text-col">
+                <h2 class="section-title">¿Quiénes Somos?</h2>
+                <p>No somos una universidad tradicional. Somos un hub de innovación donde convergen mentes brillantes para desafiar el status quo.</p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>98%</h3>
+                        <p>Empleabilidad</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Comunidad CUA</p>
+                    </div>
+                </div>
+            </div>
+            <div class="img-col">
+                <img src="CUA.png" class="img-tech" alt="Meeting Tech">
+            </div>
+        </div>
+    </section>
+
+    <section id="carreras" class="section">
+        <h2 class="section-title">Programas d<span class="highlight">e Licenciatura</span></h2>
+        <div class="carreras-grid container">
+            <article class="card-carrera">
+                <div class="icon-box"><i class="fas fa-robot"></i></div>
+                <h3>Informática Administraticva</h3>
+                <p>Domina el proceso administrativo y las tecnologías de la información.</p>
+            </article>
+            <article class="card-carrera">
+                <div class="icon-box"><i class="fas fa-vr-cardboard"></i></div>
+                <h3>Ciencias de la Educación</h3>
+                <p>Crea nuevas formas para mejorar los entornos educativos con innovaciones actuales.</p>
+            </article>
+            <article class="card-carrera">
+                <div class="icon-box"><i class="fas fa-shield-alt"></i></div>
+                <h3>Administración Pública</h3>
+                <p>Administra y gestiona de manera eficiente los recursos del sector público</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="galeria" class="section container">
+        <h2 class="section-title">Soy <span class="highlight">CUA</span></h2>
+        <div class="gallery">
+            <img src="Campus1.png" alt="Coding">
+            <img src="Campus2.png" alt="Team">
+            <img src="Campus3.png" alt="Library">
+            <img src="Campus4.png" alt="Lab">
+        </div>
+    </section>
+
+    <section id="info" class="section container">
+        <div class="glass-panel">
+            <div class="tabs">
+                <button class="tab active" data-tab="dna">Misión</button>
+                <button class="tab" data-tab="target">Visión</button>
+                <button class="tab" data-tab="core">Valores</button>
+            </div>
+            <div class="tab-content active" id="dna">
+                <h3>Nuestra MISIÓN</h3>
+                <p>Formar profesionistas competentes que respondan a las expectativas del entorno con calidad humana. Capaces de resolver conflictos de la empresa, la sociedad y la vida, sin perder de vista su aspiración por el logro del éxito profesional, mediante un modelo educativo que contribuya al desarrollo económico, social y cultural del país.</p>
+            </div>
+            <div class="tab-content" id="target">
+                <h3>Nuestra VISIÓN</h3>
+                <p>Proyectamos ser un actor principal de excelencia en hábitos intelectuales y morales en el desarrollo de nuestra localidad. Buscamos que los profesionales formados en su seno se distingan por su competencia profesional, su afán de servir resposablemente a la sociedad, su sentido de solidaridad y su conducción ética en el campo laboral.</p>
+            </div>
+            <div class="tab-content" id="core">
+                <h3>Nuestros VALORES</h3>
+                <p>Respeto, Responsabilidad, Trabajo, Congruencia, Constancia y Honestidad</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section">
+        <div class="contact-wrapper">
+            <h2>Únete al Futuro</h2>
+            <form id="contactForm">
+                <input type="text" placeholder="Nombre de Agente" required>
+                <input type="email" placeholder="Email Corporativo" required>
+                <textarea placeholder="Tu mensaje..." rows="4" required></textarea>
+                <button type="submit" class="btn-glow">INICIAR MISIÓN</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© <span id="year"></span> Somos Ángeles // CALLE H.AYUNTAMIENTO S/N , 54660, HUEHUETOCA, México, MX</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
